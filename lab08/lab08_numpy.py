@@ -81,9 +81,7 @@ print("shape:", matrix[-2:, -2:].shape)
 print("\n--- Задание 5 ---")
 
 changed_hours = hours.copy()
-# Заменяем элементы с индексами 2–4 на 99
 changed_hours[2:5] = 99
-# Заменяем каждый второй элемент (начиная с первого, т.е. с индекса 0) на -1
 changed_hours[::2] = -1
 
 print("changed_hours:", changed_hours)
@@ -93,11 +91,8 @@ print("Исходный hours:", hours)
 # и изменение changed_hours привело бы к изменению hours.
 
 changed_matrix = matrix.copy()
-# Заменяем всю вторую строку на нули
 changed_matrix[1, :] = 0
-# Заменяем последний столбец на -1
 changed_matrix[:, -1] = -1
-# Заменяем центральный блок 3×3 (индексы строк и столбцов 1–3) на 100
 changed_matrix[1:4, 1:4] = 100
 
 print("changed_matrix:\n", changed_matrix)
