@@ -2,7 +2,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 from pathlib import Path
 
-charts = Path("charts")
+charts = 'lab11' / Path("charts")
 charts.mkdir(exist_ok=True)
 
 
@@ -97,7 +97,7 @@ plt.close()
 # Task 6
 
 
-with open('conclusions.txt', 'w', encoding='utf-8') as f:
+with open('lab11/conclusions.txt', 'w', encoding='utf-8') as f:
     f.write("1. В пятницу библиотеку посетили чаще всего — 76 человек.\n")
     f.write("2. Самый популярный факультатив - Python, его выбрали 34 студента.\n")
     f.write("3. Большинство студентов добираются до университета за 15-25 минут.\n")
